@@ -6,6 +6,11 @@ class Lastingfm < Formula
   license "MIT"
   head "https://github.com/rogeriopvl/lasting.fm.git", branch: "main"
 
+  bottle do
+    root_url "https://github.com/rogeriopvl/homebrew-tap/releases/download/lastingfm-0.1.0"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe: "24082e96e83a19aba5ec0f92be0a7e5c9bd98ab5717811e5b277fa0bd5272dd8"
+  end
+
   depends_on "rust" => :build
   depends_on :macos
 
